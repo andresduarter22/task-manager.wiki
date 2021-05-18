@@ -1,0 +1,15 @@
+# Introduction
+
+The project was started with the idea to develop a task manager to schedule and execute tasks.
+ 
+# Project Scope
+
+The app currently handles two types of task: 
+* API request tasks: Enables the user to send GET or POST requests to a predefined URL.
+* DB tasks: Enables the user to operate a Mongo DB with the basic queries.
+
+# Features
+
+* Modular task configurations
+* performs API tasks
+* performs DB tasks
