@@ -1,13 +1,13 @@
-#Stack
+# Stack
 ## OS
 ## Docker
 
-#Diagram
+# Diagram
  	
 [[https://raw.githubusercontent.com/andresduarter22/Task-manager/development/docs/devops_diag(1).jpg|border|Infrastructrure Diagram]] 
-#Jenkins Server
+# Jenkins Server
 
-#Nexus3
+# Nexus3
 
-#Sonar
+# Sonar
 
