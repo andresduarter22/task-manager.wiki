@@ -1,4 +1,4 @@
-# Stack
+== Stack ==
 
 Following technologies are needed by the application to function propperly:
 
