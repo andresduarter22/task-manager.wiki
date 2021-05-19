@@ -9,8 +9,7 @@ The application runs natively on a Linux Debian distro, however, as this app is 
 Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow to package up an application with all of the parts it needs, such as libraries and other dependencies, and deploy it as one package.
 
 # Using Docker to run the application
-
-   After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
+After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
 
 * Pure docker: 
 ** Mount the mongo container with the command: `docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo`
