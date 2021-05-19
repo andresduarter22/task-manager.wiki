@@ -1,8 +1,7 @@
-# Welcome to the Task Manager Wiki! 
-
-# Sections:
+## Welcome to the Task Manager Wiki! 
 
 
+## Sections:
 ***
 ## [[Project Overview]]
 
