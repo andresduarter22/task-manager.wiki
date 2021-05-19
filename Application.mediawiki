@@ -2,21 +2,21 @@ All the fundamental components of the application are explained in this section.
 
 # Stack
 
-##Python
+## Python
 
 Version: 3.8
 For using 3rd party packages, PyPI is used.
 
-##Redis
+## Redis
 
-##Mongo
+## Mongo
 
-##Flask
+## Flask
 
 # Class Diagram
  	
 
-[[https://raw.githubusercontent.com/andresduarter22/Task-manager/master/docs/Task_Manager_ClassDiag_v0.2.png|border|Class Diagram]] 
+[[https://raw.githubusercontent.com/andresduarter22/Task-manager/development/docs/Task_Manager_ClassDiag_0_1.jpg|border|Class Diagram]] 
 # Endpoints
 
 ##DB Tasks
