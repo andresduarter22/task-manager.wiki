@@ -14,7 +14,9 @@ For using 3rd party packages, PyPI is used.
 ##Flask
 
 # Class Diagram
+ 	
 
+[[File:https://raw.githubusercontent.com/andresduarter22/Task-manager/master/docs/Task_Manager_ClassDiag_v0.2.png|border|Class Diagram]] 
 # Endpoints
 
 ##DB Tasks
