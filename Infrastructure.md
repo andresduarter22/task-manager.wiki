@@ -1,5 +1,10 @@
 # Stack
+
+Following technologies are needed by the application to function propperly:
+
 ## OS
+The application runs natively on a Linux Debian distro, however, as this app is distibuted over docker images, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/] ).
+
 ## Docker
 
 # Diagram
