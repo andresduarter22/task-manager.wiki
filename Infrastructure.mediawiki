@@ -12,7 +12,7 @@ Docker is a tool designed to make it easier to create, deploy, and run applicati
 
 After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
 
-{{#menu:
+{{menu:
 
 * Pure docker: 
 ** Mount the mongo container with the command: `docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo`
