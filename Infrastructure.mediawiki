@@ -2,17 +2,30 @@
 
 Following technologies are needed by the application to function propperly:
 
-## OS
-The application runs natively on a Linux Debian distro, however, as this app is distibuted over docker images, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/ Docker Installation] ).
+=== OS ===
+The application runs natively on a Linux Debian distro, however, as this app is distibuted over docker images (explained in, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/ Docker Installation] ).
 
-## Docker
+=== Docker ===
+Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow to package up an application with all of the parts it needs, such as libraries and other dependencies, and deploy it as one package.
 
-# Diagram
+## Using Docker to run the application
+
+After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
+
+* Pure docker: 
+** Mount the mongo container with the command: `docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo`
+** Go to the path where you cloned the GIT repo.
+** build the docker image by running: `docker build -t taskapp .`
+** Run the recently created image: `docker run --rm taskapp`
+** You are ready to send requests via the API (see [Application]).
+
+== Diagram ==
  	
 [[https://raw.githubusercontent.com/andresduarter22/Task-manager/development/docs/devops_diag(1).jpg|border|Infrastructrure Diagram]] 
-# Jenkins Server
 
-# Nexus3
+== Jenkins Server ==
 
-# Sonar
+== Nexus3 ==
+
+== Sonar ==
 
