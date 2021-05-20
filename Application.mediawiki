@@ -1,24 +1,64 @@
 All the fundamental components of the application are explained in this section.
 
-#### Stack
+== Stack ==
 
-## Python
+=== Python ===
 
 Version: 3.8
 For using 3rd party packages, PyPI is used.
+The built-in package for creating virtual environments (venv) is used for installing dependencies locally for the project.
 
-## Redis
+Other dependencies needed:
 
-## Mongo
+* Flask: Web service micro-framework.
+* Flask_restful: Extension of Flask for creating RESTful APIs.
+* requests: Package for handling  HTTP requests.
+* PyYAML: Package for interacting with YAML files.
+* redis: REmote DIctionary Service is an in-memory database management package.
+* pymongo: Python driver for mongo databases
 
-## Flask
+=== Mongo ===
 
-# Class Diagram
+The non-relational database 'Mongo DB' is implemented to serve the DB tasks.
+The parameters used for the database are detailed below.
+
+
+----
+Staging Environment:
+
+Database Host: 10.28.108.168:27017 //Ports are not exposed.
+Database Name: db_task
+Database Colection: test
+----
+Production Environment:
+
+Database Host: 10.28.108.139:27017 //Ports are not exposed.
+Database Name: db_task
+Database Colection: test
+----
+
+=== Flask ===
+Flask is a micro web framework written in Python. It is classified as a microframework because it does not require particular tools or libraries.
+In this application Flask is used to publish a web server to interact with the application's underlying data.
+
+----
+Staging Environment:
+
+Flask IP: 10.28.108.168
+Flask Port: 5000
+----
+Production Environment:
+
+Flask IP: 10.28.108.139
+Flask Port: 5000
+----
+
+== Class Diagram ==
  	
-
 [[https://raw.githubusercontent.com/andresduarter22/Task-manager/development/docs/Task_Manager_ClassDiag_0_1.jpg|border|Class Diagram]] 
-# Endpoints
 
-##DB Tasks
+== Endpoints ==
 
-##API Tasks
+===DB Tasks ===
+
+===API Tasks===
