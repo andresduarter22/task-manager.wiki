@@ -1,6 +1,6 @@
 All the fundamental components of the application are explained in this section.
 
-#Stack
+#### Stack
 
 ## Python
 
