@@ -4,6 +4,8 @@ The project was started with the idea to develop a task manager to schedule and 
 
 A 'Task' is defined by the sequence of steps needed to perform an action in order to obtain a certain goal. In this implementation, the system automates the process involved in executing a certain task, so the user only needs to configure under which parameters he wants the task to run, then schedule/launch it and wait for the result in the response data.
 
+The system adopts a Micro-Service architecture, which, in contrast to the traditional MVC model, tends to distribute every responsability to a so called 'Micro-Service' that assumes all the needed functionality (See more in [[Infrastructure]] ).
+
 === Project Scope ===
 
 The app currently handles two types of task: 
