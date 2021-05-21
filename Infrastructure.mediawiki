@@ -23,7 +23,7 @@ After cloning the GIT repo (see [Application]) the application ca be launched in
 
 * Using docker-compose:
 ** Go to the path where you cloned the GIT repo.
-** launch the docker-compose command: `docker-compose up`
+** launch the docker-compose command: <code>docker-compose up</code>
 ** You are ready to send requests via the API! (see [Application]).
 
 
@@ -52,7 +52,7 @@ docker pull sonatype/nexus3
 
 
 <code>
-docker run -d -it -p 8081-8084:8081-8084 -v /home/ubuntu/ATBootCamp/Nexus3/data:/nexus-data sonatype/nexus3
+docker run -d -it -p 8081-8084:8081-8084 --network devops -v /home/ubuntu/ATBootCamp/Nexus3/data:/nexus-data sonatype/nexus3
 </code>
 
 Next, some additional configurations are needed;
