@@ -65,6 +65,7 @@ Next, some additional configurations are needed;
 
 After these steps, the private registry will be configured at port 8082 and the public registry will be at port 8083.
 
+
 Now, configure docker to accept HTTP connections (Defaults to HTTPS):
 
 Edit the docker default config file:
