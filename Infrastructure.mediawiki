@@ -65,6 +65,16 @@ Next, some additional configurations are needed;
 
 After these steps, the private registry will be configured at port 8082 and the public registry will be at port 8083.
 
+Now, configure docker to accept HTTP connections (Defaults to HTTPS):
+
+Edit the docker default config file:
+<code>vim /etc/default/docker</code>
+
+Add the lines:
+<code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8081" </code>
+<code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8082" </code>
+<code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8083" </code>
+
 == SonarQube ==
 
 SonarQube is an open-source platform developed by SonarSource for continuous inspection of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security vulnerabilities.
