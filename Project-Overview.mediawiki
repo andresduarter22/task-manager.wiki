@@ -1,13 +1,19 @@
 # Introduction
 
 The project was started with the idea to develop a task manager to schedule and execute tasks.
+
+A 'Task' is defined by the sequence of steps needed to perform an action in order to obtain a certain goal. In this implementation, the system automates the process involved in executing a certain task, so the user only needs to configure under which parameters he wants the task to run, then schedule/launch it and wait for the result in the response data.
  
-# Project Scope
+## Project Scope
+
 The app currently handles two types of task: 
+
+
 * API request tasks: Enables the user to send GET or POST requests to a predefined URL.
 * DB tasks: Enables the user to operate a Mongo DB with the basic queries.
 
-# Features
+## Features
+
 * Modular task configurations
 * performs API tasks
 * performs DB tasks
