@@ -19,7 +19,7 @@ Other dependencies needed:
 
 === Mongo ===
 
-The non-relational database 'Mongo DB' is implemented to serve the DB tasks.
+The non-relational database 'Mongo DB' is implemented to serve the DB tasks (Datailed explanation on how to mount, see [[Infrastructure]].
 
 The parameters used for the database are detailed below.
 
