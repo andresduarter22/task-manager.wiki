@@ -59,6 +59,39 @@ Flask Port: 5000
 
 == Endpoints ==
 
+The main interaction point for the system in the actual state are the API endpoints. They are classified based on the kind of task that they are designed to perform.
+
 ===DB Tasks ===
+The following API URLs enable the user to launch DB tasks, the tasks to be performed are categorized based on the basic HTTP request types.
+It is considered that the system is running in your local system, if not, then replace <yourIP:yourPort> by the domain/IP the system is running on.
+
+* GET
+
+
+** <yourIP:yourPort>/api/v1/tasks/db - Selects all entries that were written into the database.
+
+** <yourIP:yourPort>/api/v1/tasks/db/<id> - Selects a specific entry that matches <id>.
+
+
+
+* POST
+
+
+** <yourIP:yourPort>/api/v1/tasks/db/ - Inserts a new entry to database.
+
+
+
+* PUT
+
+
+** <yourIP:yourPort>/api/v1/tasks/db/<id> - Updates a specific entry by <id>.
+
+
+
+* DELETE
+
+
+** <yourIP:yourPort>/api/v1/tasks/db/<id> - Deletes a specific entry by <id>.
+
 
 ===API Tasks===
