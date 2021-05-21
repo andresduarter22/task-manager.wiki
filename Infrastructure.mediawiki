@@ -15,10 +15,10 @@ Docker is a tool designed to make it easier to create, deploy, and run applicati
 After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
 
 * Pure docker: 
-** Mount the mongo container with the command: `docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo`
+** Mount the mongo container with the command: <code>docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo</code>
 ** Go to the path where you cloned the GIT repo.
-** build the docker image by running: `docker build -t taskapp .`
-** Run the recently created image: `docker run --rm taskapp`
+** build the docker image by running: <code>docker build -t taskapp .</code>
+** Run the recently created image: <code>docker run --rm taskapp</code>
 ** You are ready to send requests via the API! (see [Application]).
 
 * Using docker-compose:
@@ -86,23 +86,35 @@ set up directories:
 
 <code>
 mkdir ~/Documents/task_manager_bind/postgresql
+</code>
 
-
+<code>
 mkdir ~/Documents/task_manager_bind/postgresql_data
 </code>
 
 Pull docker images:
 <code>
 docker pull sonarqube:8.9.0-community
+</code>
+
+<code>
 docker pull postgres:12.1-alpine
 </code>
 
 Create Docker Volumes:
+
 <code>
 docker volume create sonarqube_data
+</code>
+
+<code>
 docker volume create sonarqube_extensions
+</code>
+
+<code>
 docker volume create sonarqube_logs
 </code>
+
 
 Run the Postgress Image:
 
@@ -133,21 +145,30 @@ Jenkins Details:
 
 <code>
 mkdir ~/Documents/task_manager_bind/jenkins
+</code>
+
+<code>
 docker pull jenkins/jenkins
+</code>
+
+<code>
 docker run -d --name jenkins --network devops -p 8080:8080 -v ~/Documents/task_manager_bind/jenkins:/var/jenkins_home jenkins/jenkins
 </code>
 
 ==== Plugins ====
 
-* Install Jenkins plugins for:
-**Docker
-**Extended Mail Notifications
-**SonarQube Scanner for Jenkins
+Install Jenkins plugins for:
+
+
+*Docker
+*Extended Mail Notifications
+*SonarQube Scanner for Jenkins
 
 
 ==== Credentials ====
 
 Add credentials for:
+
 
 * GitHub Account
 * Nexus3 User
