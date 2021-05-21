@@ -3,7 +3,7 @@
 Following the Micro-Service Architecture, the technologies listed below are needed by the application to function propperly:
 
 === OS ===
-The application runs natively on a Linux Debian distro, however, as this app is distibuted over docker images (explained in, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/ Docker Installation] ).
+The application runs natively on a GNU/Linux Debian distro, however, as this app is distibuted over docker images (explained in, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/ Docker Installation] ).
 
 === Docker ===
 Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow to package up an application with all of the parts it needs, such as libraries and other dependencies, and deploy it as one package.
