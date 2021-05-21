@@ -12,7 +12,7 @@ Docker is a tool designed to make it easier to create, deploy, and run applicati
 ==== Using Docker to run the application ====
 
 
-After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
+After cloning the GIT repo (see [[Application]] ) the application ca be launched in two ways:
 
 * Pure docker: 
 ** Mount the mongo container with the command: <code>docker run -d -v /home/YOUR_USER/mongo/data/:/mongo-data mongo</code>
@@ -46,14 +46,24 @@ Nexus3 Details:
 
 === Set Nexus3 Up === 
 
+Download the image:
+
 <code>
 docker pull sonatype/nexus3
 </code>
 
+Create a network: 
+
+<code>
+docker network create --attachable devops
+</code>
+
+Run the Nexus3 image:
 
 <code>
 docker run -d -it -p 8081-8084:8081-8084 --network devops -v /home/ubuntu/ATBootCamp/Nexus3/data:/nexus-data sonatype/nexus3
 </code>
+
 
 Next, some additional configurations are needed;
 
