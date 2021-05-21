@@ -73,7 +73,7 @@ Flask Port: 5000
 
 The main interaction point for the system in the actual state are the API endpoints. They are classified based on the kind of task that they are designed to perform.
 
-It is considered that the system is running in your local system, if not, then replace <yourIP:yourPort> by the domain/IP the system is running on.
+It is considered that the system is running in your local system, if not, then replace "yourIP:yourPort" by the domain/IP the system is running on.
 
 ===DB Tasks ===
 The following API URLs enable the user to launch DB tasks, the tasks to be performed are categorized based on the basic HTTP request types.
