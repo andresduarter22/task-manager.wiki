@@ -3,10 +3,10 @@
 
 === Sections: ===
 
-* ==== [[Project Overview]] ====
+==== [[Project Overview]] ====
 
-* ==== [[Application]] ==== 
+==== [[Application]] ==== 
 
-* ==== [[Infrastructure]] ==== 
+==== [[Infrastructure]] ==== 
 
 
