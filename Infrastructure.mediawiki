@@ -1,6 +1,6 @@
 == Stack ==
 
-Following technologies are needed by the application to function propperly:
+Following the Micro-Service Architecture, the technologies listed below are needed by the application to function propperly:
 
 === OS ===
 The application runs natively on a Linux Debian distro, however, as this app is distibuted over docker images (explained in, it runs on any OS that supports Docker (see [https://docs.docker.com/engine/install/ Docker Installation] ).
@@ -8,7 +8,10 @@ The application runs natively on a Linux Debian distro, however, as this app is 
 === Docker ===
 Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow to package up an application with all of the parts it needs, such as libraries and other dependencies, and deploy it as one package.
 
-# Using Docker to run the application
+
+==== Using Docker to run the application ====
+
+
 After cloning the GIT repo (see [Application]) the application ca be launched in two ways:
 
 * Pure docker: 
@@ -26,11 +29,123 @@ After cloning the GIT repo (see [Application]) the application ca be launched in
 
 == Diagram ==
  	
-[[https://raw.githubusercontent.com/andresduarter22/Task-manager/development/docs/devops_diag(1).jpg|border|Infrastructrure Diagram]] 
+[[https://raw.githubusercontent.com/andresduarter22/Task-manager/devops/jenkins/docs/devops_infrastructure_diag.jpg|border|Infrastructrure Diagram]] 
 
-== Jenkins Server ==
 
 == Nexus3 ==
 
-== Sonar ==
+Sonatype's Nexus3 is a repository management tool, in which a user can create private registries or link to public registries to obtain a better control over software versions. This also allows for the development team to easily coordinate work on the same image.
+
+
+Nexus3 Details:
+
+* IP: 10.28.108.139
+* Ports: 8081-8084
+* Volumes: 
+* Bind mount host path: /home/ubuntu/ATBootCamp/Nexus3/data
+
+=== Set Nexus3 Up === 
+
+<code>
+docker pull sonatype/nexus3
+docker run -d -it -p 8081-8084:8081-8084 -v /home/ubuntu/ATBootCamp/Nexus3/data:/nexus-data sonatype/nexus3
+</code>
+
+Next, some additional configurations are needed;
+
+* Enter http://0.0.0.0:8081 (local)
+* Go to the left panel, click on 'Repositories' --> The repositories window opens.
+* Click on 'Create Repository' --> the repository recipe list opens.
+* Create a repo for each of the recipes: docker(hosted), docker(proxy), docker(public), using ports: 8082, _, 8083
+
+
+After these steps, the private registry will be configured at port 8082 and the public registry will be at port 8083.
+
+== SonarQube ==
+
+SonarQube is an open-source platform developed by SonarSource for continuous inspection of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security vulnerabilities.
+
+
+SonarQube Details:
+
+* IP: 10.28.108.168
+* Ports: 9000
+* Volumes: mongodata, sonarqube_data, sonarqube_extensions, sonarqube_logs
+* Bind mounts host path:
+** ~/Documents/task_manager_bind/postgresql
+** ~/Documents/task_manager_bind/postgresql_data
+
+
+=== Set SonarQube Up === 
+
+set up directories: 
+
+<code>
+mkdir ~/Documents/task_manager_bind/postgresql
+mkdir ~/Documents/task_manager_bind/postgresql_data
+</code>
+
+Pull docker images:
+<code>
+docker pull sonarqube:8.9.0-community
+docker pull postgres:12.1-alpine
+</code>
+
+Create Docker Volumes:
+<code>
+docker volume create sonarqube_data
+docker volume create sonarqube_extensions
+docker volume create sonarqube_logs
+</code>
+
+Run the Postgress Image:
+
+<code>
+docker run -d --name sonardb --network devops --restart always -e POSTGRES_USER=sonar -e POSTGRES_PASSWORD=sonaradmin -v ~/Documents/task_manager_bind/postgresql:/var/lib/postgresql -v ~/Documents/task_manager_bind/postgresql_data:/var/lib/postgresql/data postgres:12.1-alpine
+</code>
+
+Run the SonarQube Image:
+
+<code>
+docker run -d --name sonarqube --network devops -p 9000:9000 -e SONAR_JDBC_URL=jdbc:postgresql://sonardb:5432/sonar -e SONAR_JDBC_USERNAME=sonar -e SONAR_JDBC_PASSWORD=sonaradmin -v sonarqube_data:/opt/sonarqube/data -v sonarqube_extensions:/sonarqube/extensions -v sonarqube_logs:/opt/sonarqube/logs sonarqube:8.9.0-community
+</code>
+
+
+
+== Jenkins Server ==
+
+Jenkins is an open-source automation tool written in Java with plugins built for Continuous Integration purposes. Jenkins is used to build and test your software projects continuously making it easier for developers to integrate changes to the project, and making it easier for users to obtain a fresh build.
+
+
+Jenkins Details:
+
+* IP: 10.28.108.168
+* Ports: 8080
+* Bind mount host path: ~/Documents/task_manager_bind/jenkins
+
+=== Set Jenkins Up === 
+
+<code>
+mkdir ~/Documents/task_manager_bind/jenkins
+docker pull jenkins/jenkins
+docker run -d --name jenkins --network devops -p 8080:8080 -v ~/Documents/task_manager_bind/jenkins:/var/jenkins_home jenkins/jenkins
+</code>
+
+==== Plugins ====
+
+* Install Jenkins plugins for:
+**Docker
+**Extended Mail Notifications
+**SonarQube Scanner for Jenkins
+
+
+==== Credentials ====
+
+Add credentials for:
+
+* GitHub Account
+* Nexus3 User
+* Sonarqube User
+* SSH Credentials
+* Login Info for remote Hosts
 
