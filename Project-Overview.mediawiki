@@ -14,7 +14,7 @@ The app currently handles two types of task:
 
 === Features ===
 
-* Web App
+* RESTful Web API
 * Modular task configurations
 * performs API tasks
 * performs DB tasks
