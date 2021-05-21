@@ -72,8 +72,11 @@ Edit the docker default config file:
 
 Add the lines:
 <code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8081" </code>
+
 <code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8082" </code>
+
 <code>DOCKER_OPTS = "$DOCKER_OPTS-insecure-registry=10.28.108.139:8083" </code>
+
 
 == SonarQube ==
 
