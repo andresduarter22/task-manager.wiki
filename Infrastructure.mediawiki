@@ -206,3 +206,14 @@ Add credentials for:
 
 [[https://raw.githubusercontent.com/andresduarter22/task-manager/development/docs/final_dfd.png]]
 
+*Install requirements
+*Unit tests
+*Static code analysis
+*Build docker image
+*Promote docker image
+*Mount docker image
+*Acceptance testing
+*Send email
+
+
+
