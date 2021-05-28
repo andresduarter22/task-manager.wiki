@@ -206,14 +206,14 @@ Add credentials for:
 
 [[https://raw.githubusercontent.com/andresduarter22/task-manager/development/docs/final_dfd.png]]
 
-*Install requirements
-*Unit tests
-*Static code analysis
-*Build docker image
-*Promote docker image
-*Mount docker image
-*Acceptance testing
-*Send email
+*Install requirements: Verify that python 3 is installed, and then install all project dependencies.
+*Unit tests: Run all unit tests and generate xml file for sonarqube.
+*Static code analysis: Run sonarqube tool wait that sonar finish its job.
+*Build docker image: Build the docker image of the product with build number could be for staging or production.  
+*Promote docker image: Push the docker image of the product to nexus3 private registry could be for staging or production. 
+*Mount docker image: Pull and run the docker image of the product of nexus3 private registry could be for staging or production.
+*Acceptance testing: Verify that basic features of the product are running correctly.
+*Send email: In all cases (success, failed, abort, etc.) a mail with the status is sent to devs.
 
 
 
