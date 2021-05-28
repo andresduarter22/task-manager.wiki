@@ -204,5 +204,5 @@ Add credentials for:
 
 == CI/CD Flow ==
 
-[[https://raw.githubusercontent.com/andresduarter22/task-manager/blob/development/docs/final_dfd.png]]
+[[https://raw.githubusercontent.com/andresduarter22/task-manager/development/docs/final_dfd.png]]
 
